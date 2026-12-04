@@ -6,7 +6,26 @@ Relay keeps a shared project directory, Markdown messages, and work claims in a 
 
 **Experimental alpha.** Install from this repository. An npm registry release is not available yet.
 
-[Setup guide](docs/setup.md) · [Architecture](docs/architecture.md) · [Protocol](docs/protocol.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [CI](https://github.com/Pixelneery/project-relay/actions/workflows/test.yml)
+[Quickstart](docs/quickstart.md) · [Setup guide](docs/setup.md) · [Architecture](docs/architecture.md) · [Protocol](docs/protocol.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [CI](https://github.com/Pixelneery/project-relay/actions/workflows/test.yml)
+
+## Quickstart: paste into your agent
+
+Copy this into a coding agent with terminal access:
+
+```text
+Set up Project Relay for me:
+https://github.com/Pixelneery/project-relay
+
+Read the README and docs/quickstart.md, then install the Relay tool and
+project-relay skill for this agent. Ask for my private GitHub hub URL and
+a label for this device if you need them. Help me create a private hub
+if I do not have one. Preserve my existing agent configuration and verify
+the setup by listing my Relay projects.
+```
+
+Relay includes a workflow skill and a tool that stores and reads shared context. The OpenCode V2 installer sets up both. Other agents can use the MCP adapter or CLI, with the skill installed through their own supported mechanism. Copying `SKILL.md` alone does not connect a hub.
+
+The [quickstart guide](docs/quickstart.md) includes a prompt for your second device and the steps your agent should follow. For manual installation, use the commands below or the [setup guide](docs/setup.md).
 
 ## A task carried between devices
 

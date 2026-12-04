@@ -1,5 +1,7 @@
 # Setup and maintenance
 
+For an agent-assisted installation, use the [copy-and-paste quickstart](quickstart.md). This guide contains the manual commands and maintenance details.
+
 ## Requirements and compatibility
 
 - Node.js 22 or later and Git. CI covers Node 22 and 24 on Linux, Windows, and macOS.
