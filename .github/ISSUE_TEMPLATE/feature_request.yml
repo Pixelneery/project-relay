@@ -1,0 +1,17 @@
+name: Feature request
+description: Describe a task Relay should help with.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What task is difficult today?
+      description: Describe your workflow and current workaround.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Include an example of how you would use it and any alternatives you considered.
+    validations:
+      required: true

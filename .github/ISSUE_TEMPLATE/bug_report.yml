@@ -1,0 +1,40 @@
+name: Bug report
+description: Report a reproducible problem with Relay.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "For vulnerabilities, use the private security report linked from SECURITY.md. Use placeholders for private repositories and paths."
+  - type: input
+    id: version
+    attributes:
+      label: Relay version or commit
+      placeholder: v0.1.0-alpha.1
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: OS, Node version, Git version, and CLI, native plugin, or MCP. Include the OpenCode or MCP client version when relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Use a disposable hub and synthetic data where possible. Include the command or action and its parameters with private details removed.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: Relevant output
+      description: Review output for credentials, project names, repository URLs, and local paths before posting.
+      render: text
